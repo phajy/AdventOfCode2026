@@ -1,0 +1,12 @@
+name = "AdventOfCode2026"
+version = "0.1.0"
+defaultTargets = ["adventofcode2026"]
+
+# Add each day here, e.g. roots = ["Day01", "Day02"]
+[[lean_lib]]
+name = "AoC"
+roots = ["Day01"]
+
+[[lean_exe]]
+name = "adventofcode2026"
+root = "Main"
